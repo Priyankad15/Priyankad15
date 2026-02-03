@@ -70,7 +70,7 @@
 
 ### ☁️ Cloud & DevOps
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes,terraform&theme=dark&perline=6" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform&theme=dark&perline=6" />
 </a>
 <br/>
 <a href="https://skillicons.dev">
@@ -304,7 +304,7 @@ mindmap
 
 <br/>
 
-**🏆 "Solving 300+ problems taught me: Persistence beats perfection!" 🏆**
+**🏆 "Solving 100+ problems taught me: Persistence beats perfection!" 🏆**
 
 <br/>
 
