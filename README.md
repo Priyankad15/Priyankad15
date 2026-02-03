@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=1000&color=00F7FF&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=120&lines=Hi+there+👋+I'm+Priyanka!;AI+%26+Cloud+Enthusiast+☁️;Full-Stack+Developer+💻;300%2B+Problems+Solved+🏆;Turning+Ideas+into+Reality+🚀;Building+the+Future+with+Code+✨" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=2800&pause=1000&color=00F7FF&background=00000000&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=120&lines=Hi+there+👋+I'm+Priyanka!;AI+%26+Cloud+Enthusiast+☁️;Full-Stack+Developer+💻;100%2B+Problems+Solved+🏆;Turning+Ideas+into+Reality+🚀;Building+the+Future+with+Code+✨" alt="Typing SVG" />
   </a>
 </p>
 
@@ -40,7 +40,7 @@
 
 ### 🔤 Languages
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,c,cpp&theme=dark&perline=6" />
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript&theme=dark&perline=6" />
 </a>
 
 ### 🎨 Frontend
@@ -74,7 +74,7 @@
 </a>
 <br/>
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=linux,git,github,gitlab,jenkins,ansible&theme=dark&perline=6" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,gitlab,jenkins&theme=dark&perline=6" />
 </a>
 
 </div>
@@ -296,7 +296,7 @@ mindmap
 
 ### 👀 Profile Views Counter
 
-<img src="https://komarev.com/ghpvc/?username=Priyankad15&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=Priyankad15&label=Profile%0Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 
 <br/><br/>
 
